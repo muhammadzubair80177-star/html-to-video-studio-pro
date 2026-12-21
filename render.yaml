@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: html-to-video-studio-pro
+    runtime: docker
+    plan: starter
+    healthCheckPath: /
+    envVars:
+      - key: NODE_ENV
+        value: production
